@@ -4,9 +4,42 @@ const episodes = [
         title: 'Tập 01: KHÔNG CÓ GÌ QUÝ HƠN ĐỘC LẬP TỰ DO',
         videoId: '6zB-KIdJaO8',
         image: 'assets/ho_chi_minh_style_1.png',
-        detail: 'Tập đầu tiên đi sâu vào tư tưởng cốt lõi và vĩ đại nhất của Chủ tịch Hồ Chí Minh: "Không có gì quý hơn độc lập, tự do". Trong lịch sử, đây là lời hiệu triệu thức tỉnh cả dân tộc đứng lên làm chủ vận mệnh. Trong bối cảnh kinh doanh hiện đại, triết lý này mang ý nghĩa sâu sắc về tinh thần tự chủ chiến lược và khát vọng khởi nghiệp độc lập. Nó đặt ra yêu cầu bức thiết cho các doanh nghiệp Việt Nam: phải thoát khỏi tâm lý phụ thuộc, xây dựng năng lực tự cường và không ngừng vươn lên làm chủ chuỗi giá trị. Thay vì mãi là người làm thuê hay gia công cho các tập đoàn nước ngoài, doanh nghiệp cần định vị lại bản thân để trở thành người tạo ra luật chơi trên thị trường.',
-        analysis: 'Phân tích dưới góc độ quản trị chiến lược, "độc lập, tự do" chính là sự tự chủ hoàn toàn về ba trụ cột: Tài chính, Công nghệ và Thị trường.<br><br><strong>1. Tự chủ Tài chính:</strong> Tránh việc lạm dụng đòn bẩy tài chính hoặc bị thâu tóm bởi các quỹ đầu tư có ý đồ thù địch.<br><strong>2. Tự chủ Công nghệ:</strong> Nắm giữ Core Tech (công nghệ lõi) là vũ khí tối thượng giúp doanh nghiệp tạo rào cản xâm nhập vững chắc.<br><strong>3. Tự chủ Thị trường:</strong> Đa dạng hóa tệp khách hàng, không phụ thuộc vào một đối tác hay một nền tảng duy nhất.<br><br>Một doanh nghiệp chỉ có thể duy trì lợi thế cạnh tranh bền vững khi họ giữ được sự "độc lập" trong các quyết định mang tính sống còn.',
-        lesson: '<ul style="margin-left: 20px; display: flex; flex-direction: column; gap: 10px;"><li><strong>Cấp độ cá nhân:</strong> Mỗi nhân sự cần rèn luyện tính chủ động (Proactivity), tự học hỏi và chịu trách nhiệm 100% với kết quả công việc. Không có tư duy chờ đợi phân công.</li><li><strong>Cấp độ lãnh đạo:</strong> Tăng cường phân quyền (Empowerment) cho cấp dưới để họ có "không gian tự do" sáng tạo, đổi mới.</li><li><strong>Cấp độ tổ chức:</strong> Không ngừng đầu tư nguồn lực vào R&D (Nghiên cứu & Phát triển) để bảo vệ năng lực cốt lõi, từ chối những cám dỗ lợi nhuận ngắn hạn nếu nó làm tổn hại tính tự chủ lâu dài.</li></ul>'
+        detail: `
+<h4 style="color: var(--accent-gold); margin-bottom: 10px;">1. Bối cảnh và nguồn cảm hứng</h4>
+<ul style="margin-bottom: 15px;">
+    <li><strong>Cơ duyên của khách mời:</strong> Anh Nguyễn Thành Nam chia sẻ việc nghiên cứu tư tưởng Hồ Chí Minh bắt đầu từ năm 2002, khi FPT gặp bế tắc trong việc thâm nhập thị trường Mỹ. Tại đây, anh tìm thấy cuốn sách <em>Hồ Chí Minh: A Life</em> của William Duiker. Cuốn sách giúp anh nhìn nhận cuộc đời Cụ Hồ một cách logic, khách quan và rút ra những bài học quản trị sâu sắc.</li>
+    <li><strong>Tầm quan trọng của câu hỏi "Tại sao":</strong> Thay vì chỉ học về các sự kiện lịch sử (Cái gì), chúng ta cần hiểu bối cảnh và lý do (Tại sao) Cụ Hồ đưa ra các quyết định đó. Câu hỏi "Tại sao" giúp người lãnh đạo thuyết phục được người khác đi theo mình.</li>
+</ul>
+
+<h4 style="color: var(--accent-gold); margin-bottom: 10px;">2. Nội dung cốt lõi: "Không có gì quý hơn độc lập tự do"</h4>
+<ul>
+    <li><strong>Độc lập là Identity (Bản sắc):</strong> Khát vọng độc lập là một "vô thức" trong huyết quản người Việt, hình thành qua hàng nghìn năm đấu tranh chống phương Bắc. Chủ tịch Hồ Chí Minh là người đại diện và đánh thức bản sắc này để tập hợp lực lượng.</li>
+    <li><strong>Độc lập trong tư duy:</strong> Độc lập không có nghĩa là chống lại kẻ mạnh hay tự mình làm hết mọi việc. Độc lập là sự tự nhận thức về bản thân, có danh tính riêng và khiến đối phương phải kính trọng ý chí tự do của mình.</li>
+    <li><strong>Sức mạnh của khẩu hiệu:</strong> Khẩu hiệu này có tính phổ quát toàn cầu, chạm đến tâm hồn của cả những người ở phía đối đầu (như nhân dân Mỹ) vì nó nói lên khao khát cơ bản của con người.</li>
+</ul>`,
+        analysis: `
+<h4 style="color: var(--accent-gold); margin-bottom: 10px;">3. Các bài học thực tiễn từ hành trình của Nguyễn Tất Thành</h4>
+<ul>
+    <li><strong>A. Bài học "Vượt sướng" và Tham vọng:</strong> Nguyễn Tất Thành vốn là "con ông cháu cha" (dòng dõi danh giá) nhưng đã chọn con đường gian khổ. Bài học: Để vượt qua sự hưởng thụ (vượt sướng), con người cần một tham vọng đủ lớn. Tham vọng không chỉ là kiếm tiền mà là thực hiện những việc bố mẹ hoặc thế hệ trước không dám làm.</li>
+    <li><strong>B. Chọn điểm bắt đầu phù hợp (Bài học làm "Phụ bếp"):</strong> Nguyễn Tất Thành chọn làm phụ bếp trên tàu vì đây là nghề dễ nhất đối với một người chưa có kinh nghiệm nhưng lại giúp ông được đi khắp thế giới và giao tiếp với nhiều tầng lớp xã hội. Bài học cho doanh nghiệp: Khi mới bắt đầu hoặc vào một môi trường mới, nên chọn vị trí giúp bạn giao tiếp được nhiều nhất và học hỏi nhanh nhất thay vì đòi hỏi vị trí cao.</li>
+    <li><strong>C. Bốn cách để có tri thức:</strong> Anh Nam nhắc lại "khẩu quyết" từ Thiếu tướng tình báo Nguyễn Đình Ngọc về cách tích lũy trí tuệ:
+        <ul style="margin-top: 8px;">
+            <li>Học nhi chi: Học qua trường lớp (dễ quên nhất).</li>
+            <li>Hành nhi chi: Học qua công việc thực tế.</li>
+            <li>Du nhi chi: Học qua việc đi lại, giao tiếp và quan sát thế giới.</li>
+            <li>Khốn nhi chi: Học khi rơi vào hoàn cảnh khó khăn (tri thức bền vững nhất).</li>
+        </ul>
+    </li>
+    <li><strong>D. Năng lực thỏa hiệp để đạt mục tiêu lớn:</strong> Hồ Chí Minh là bậc thầy về thỏa hiệp (nhượng bộ) trong những thứ không phải là cốt lõi để tập trung nguồn lực cho mục tiêu bất biến là Độc lập. Ví dụ về chữ Quốc ngữ: Dù chữ Quốc ngữ do người phương Tây mang đến, Cụ vẫn quyết định phổ cập nó vì nó thực tế, nhanh chóng giúp dân trí phát triển để phục vụ công tác tuyên truyền kháng chiến. Bài học quản trị: Người lãnh đạo cần biết bỏ qua những chỉ trích nhỏ nhặt hoặc những thứ không quan trọng để dồn lực cho mục tiêu sống còn của doanh nghiệp.</li>
+</ul>`,
+        lesson: `
+<h4 style="color: var(--accent-red); margin-bottom: 10px;">4. Ứng dụng trong khởi nghiệp và quản trị ngày nay</h4>
+<ul>
+    <li><strong>Xây dựng đội ngũ:</strong> Trong giai đoạn đầu khi không có tiền, tham vọng đủ lớn và cháy bỏng của người đứng đầu chính là vũ khí mạnh nhất để thu hút người giỏi.</li>
+    <li><strong>Lãnh đạo bản thân:</strong> Mọi người đều là lãnh đạo ở vị trí của mình (leadership 360 độ). Bạn phải độc lập về tài chính và tư duy trước khi muốn thực hiện giấc mơ của mình.</li>
+    <li><strong>Biến giấc mơ cá nhân thành mục tiêu chung:</strong> Trong một tổ chức, nếu muốn thực hiện giấc mơ riêng, hãy tìm cách biến nó thành giấc mơ của sếp hoặc của tổ chức để huy động nguồn lực.</li>
+    <li><strong>Dám dấn thân:</strong> Nếu không dám "rẽ vào ngõ tối" (chấp nhận rủi ro và khó khăn), bạn sẽ không bao giờ có được lời giải cho các vấn đề lớn.</li>
+</ul>`
     },
     {
         id: 2,
