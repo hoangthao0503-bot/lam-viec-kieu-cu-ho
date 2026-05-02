@@ -46,63 +46,198 @@ const episodes = [
         title: 'Tập 02: CHẠM VÀO TÂM HỒN',
         videoId: 'QzawFFMoDvc',
         image: 'assets/ho_chi_minh_style_2.png',
-        detail: 'Nghệ thuật thu phục nhân tâm của Bác Hồ là một trong những di sản lãnh đạo vĩ đại nhất. Bác không lãnh đạo bằng sự áp đặt quyền lực, mà bằng sự thấu hiểu sâu sắc tâm tư của từng tầng lớp – từ người nông dân chất phác đến giới trí thức tinh hoa. Trong thế giới kinh doanh phẳng ngày nay, đây chính là nghệ thuật lãnh đạo bằng sự thấu cảm (Empathy Leadership) và triết lý quản trị lấy con người làm trung tâm (Human-Centric). Tập podcast này khắc họa cách mà một nhà lãnh đạo thực thụ có thể khơi dậy tiềm năng to lớn bên trong mỗi cá nhân, kết nối họ lại bằng một niềm tin chung và tạo ra một tổ chức có sức mạnh vô song.',
-        analysis: 'Dưới lăng kính của Quản trị Nhân sự Hiện đại (HRM), việc "chạm vào tâm hồn" tạo ra sự Gắn kết Nhân viên (Employee Engagement) ở mức độ cao nhất.<br><br>Nhà lãnh đạo xuất chúng (Transformational Leader) hiểu rằng tiền bạc và KPI chỉ là động lực bậc thấp. Để tổ chức đạt được hiệu suất phi thường, lãnh đạo phải mang đến cho đội ngũ một "Ý nghĩa công việc" (Purpose). Khi nhân sự cảm thấy được tôn trọng và thấu hiểu, họ sẵn sàng cống hiến vượt mức mong đợi. Tương tự trong Marketing, thương hiệu nào "chạm" được vào cảm xúc của khách hàng sẽ xây dựng được lòng trung thành thương hiệu (Brand Loyalty) bền vững.',
-        lesson: '<ul style="margin-left: 20px; display: flex; flex-direction: column; gap: 10px;"><li><strong>Lãnh đạo phục vụ (Servant Leadership):</strong> Lãnh đạo không phải là người đứng trên chỉ tay, mà là người hỗ trợ, tháo gỡ rào cản và đồng hành cùng nhân viên.</li><li><strong>Lắng nghe sâu (Deep Listening):</strong> Dành thời gian cho các buổi One-on-One định kỳ để thực sự hiểu động lực và lộ trình phát triển của cấp dưới.</li><li><strong>Tối ưu hóa Trải nghiệm:</strong> Chuyển đổi tư duy từ "bán sản phẩm" sang "giải quyết nỗi đau cảm xúc" của khách hàng trong các chiến dịch truyền thông.</li></ul>'
+        detail: `
+<h4 style="color: var(--accent-gold); margin-bottom: 10px;">1. Bối cảnh và cốt lõi của nghệ thuật lãnh đạo</h4>
+<ul style="margin-bottom: 15px;">
+    <li><strong>Nghệ thuật thu phục nhân tâm:</strong> Bác Hồ không lãnh đạo bằng sự áp đặt quyền lực, mà bằng sự thấu hiểu sâu sắc tâm tư của từng tầng lớp – từ người nông dân chất phác đến giới trí thức tinh hoa.</li>
+    <li><strong>Triết lý Human-Centric:</strong> Trong thế giới kinh doanh phẳng ngày nay, đây chính là nghệ thuật lãnh đạo bằng sự thấu cảm (Empathy Leadership) và quản trị lấy con người làm trung tâm.</li>
+</ul>
+<h4 style="color: var(--accent-gold); margin-bottom: 10px;">2. Khơi dậy sức mạnh tập thể</h4>
+<ul>
+    <li><strong>Sức mạnh của sự gắn kết:</strong> Một nhà lãnh đạo thực thụ biết cách khơi dậy tiềm năng to lớn bên trong mỗi cá nhân, kết nối họ lại bằng một niềm tin chung.</li>
+    <li><strong>Tạo ra "Ý nghĩa công việc" (Purpose):</strong> Tiền bạc và KPI chỉ là động lực bậc thấp. Khi nhân sự cảm thấy được tôn trọng và thấu hiểu, họ sẵn sàng cống hiến vượt mức mong đợi.</li>
+</ul>`,
+        analysis: `
+<h4 style="color: var(--accent-gold); margin-bottom: 10px;">3. Phân tích dưới lăng kính Quản trị Nhân sự (HRM)</h4>
+<ul>
+    <li><strong>Employee Engagement (Sự gắn kết nhân viên):</strong> Lãnh đạo xuất chúng (Transformational Leader) tập trung vào việc đáp ứng nhu cầu tháp Maslow bậc cao của nhân sự.</li>
+    <li><strong>Tương đồng trong Marketing:</strong> Tương tự như việc quản trị nhân sự, thương hiệu nào "chạm" được vào cảm xúc của khách hàng sẽ xây dựng được lòng trung thành thương hiệu (Brand Loyalty) bền vững, thay vì chỉ cạnh tranh bằng giá cả.</li>
+</ul>`,
+        lesson: `
+<h4 style="color: var(--accent-red); margin-bottom: 10px;">4. Bài học thực chiến</h4>
+<ul>
+    <li><strong>Lãnh đạo phục vụ (Servant Leadership):</strong> Lãnh đạo không phải là người đứng trên chỉ tay, mà là người hỗ trợ, tháo gỡ rào cản và đồng hành cùng nhân viên.</li>
+    <li><strong>Lắng nghe sâu (Deep Listening):</strong> Dành thời gian cho các buổi One-on-One định kỳ để thực sự hiểu động lực và lộ trình phát triển của cấp dưới.</li>
+    <li><strong>Tối ưu hóa Trải nghiệm:</strong> Chuyển đổi tư duy từ "bán sản phẩm" sang "giải quyết nỗi đau cảm xúc" của khách hàng trong các chiến dịch truyền thông.</li>
+</ul>`
     },
     {
         id: 3,
         title: 'Tập 03: DĨ BẤT BIẾN, ỨNG VẠN BIẾN',
         videoId: '6xLCyzf0LuQ',
         image: 'assets/ho_chi_minh_style_3.png',
-        detail: 'Câu nói lịch sử Bác Hồ dặn cụ Huỳnh Thúc Kháng chính là kim chỉ nam cho mọi chiến lược đối nội, đối ngoại. "Dĩ bất biến" là việc kiên định, giữ vững lập trường, nguyên tắc cốt lõi và mục tiêu cuối cùng. "Ứng vạn biến" là sự uyển chuyển, linh hoạt, mềm dẻo trong phương pháp thực thi. Trong kỷ nguyên kinh tế số và thời đại VUCA (Biến động, Bất định, Phức tạp, Mơ hồ), tư tưởng này mang giá trị thực tiễn khổng lồ. Nó dạy cho các nhà quản trị cách đứng vững giữa bão táp thị trường, linh hoạt ứng phó với đối thủ mà không bao giờ đánh mất đi bản ngã và định hướng của doanh nghiệp.',
-        analysis: 'Trong Quản trị Chiến lược, "Bất biến" đại diện cho Tầm nhìn (Vision), Sứ mệnh (Mission) và Giá trị cốt lõi (Core Values). Đây là chiếc mỏ neo giữ cho doanh nghiệp không bị mất phương hướng.<br><br>Trong khi đó, "Vạn biến" đại diện cho Mô hình kinh doanh (Business Model), Chiến lược tiếp thị, và Cơ cấu tổ chức. Sự sụp đổ của nhiều tập đoàn lớn là do họ làm ngược lại: giữ "bất biến" mô hình cũ kỹ và "vạn biến" giá trị cốt lõi. Doanh nghiệp hiện đại cần áp dụng phương pháp Agile, sẵn sàng Pivot (xoay trục) sản phẩm theo sự thay đổi của công nghệ miễn là vẫn phục vụ sứ mệnh cốt lõi.',
-        lesson: '<ul style="margin-left: 20px; display: flex; flex-direction: column; gap: 10px;"><li><strong>Định hình cốt lõi:</strong> Giữ vững lập trường về chất lượng sản phẩm và đạo đức kinh doanh, tuyệt đối không thỏa hiệp vì lợi nhuận chớp nhoáng.</li><li><strong>Tư duy thiết kế (Design Thinking):</strong> Liên tục thử nghiệm (A/B testing), đo lường và tối ưu hóa các phương pháp làm việc để "ứng vạn biến" với thị hiếu người dùng.</li><li><strong>Quản trị rủi ro linh hoạt:</strong> Xây dựng các kịch bản dự phòng (Scenario planning) để có thể phản ứng nhanh nhạy, xoay chuyển tình thế kịp thời.</li></ul>'
+        detail: `
+<h4 style="color: var(--accent-gold); margin-bottom: 10px;">1. Tầm quan trọng của tư tưởng</h4>
+<ul style="margin-bottom: 15px;">
+    <li><strong>Kim chỉ nam chiến lược:</strong> Lời dặn "Dĩ bất biến, ứng vạn biến" của Bác dành cho cụ Huỳnh Thúc Kháng là nền tảng cho mọi chiến lược đối nội, đối ngoại của Việt Nam.</li>
+    <li><strong>Định nghĩa Bất biến và Vạn biến:</strong> "Bất biến" là kiên định, giữ vững nguyên tắc và mục tiêu cuối cùng. "Vạn biến" là sự mềm dẻo, linh hoạt trong phương pháp thực thi.</li>
+</ul>
+<h4 style="color: var(--accent-gold); margin-bottom: 10px;">2. Ứng dụng trong kỷ nguyên số</h4>
+<ul>
+    <li><strong>Thời đại VUCA:</strong> Trong một thế giới Biến động, Bất định, Phức tạp và Mơ hồ, tư tưởng này dạy các nhà quản trị cách đứng vững giữa bão táp mà không đánh mất bản ngã của doanh nghiệp.</li>
+</ul>`,
+        analysis: `
+<h4 style="color: var(--accent-gold); margin-bottom: 10px;">3. Phân tích Chiến lược (Strategic Management)</h4>
+<ul>
+    <li><strong>Cái Bất Biến trong doanh nghiệp:</strong> Đại diện cho Tầm nhìn (Vision), Sứ mệnh (Mission) và Giá trị cốt lõi (Core Values). Đây là chiếc mỏ neo giữ doanh nghiệp không bị trôi dạt.</li>
+    <li><strong>Cái Vạn Biến:</strong> Đại diện cho Mô hình kinh doanh (Business Model), Cơ cấu tổ chức và Chiến lược tiếp thị. Sự sụp đổ của nhiều tập đoàn lớn là do giữ "bất biến" mô hình cũ kỹ và "vạn biến" mất giá trị cốt lõi.</li>
+    <li><strong>Phương pháp Agile:</strong> Doanh nghiệp hiện đại cần sẵn sàng Pivot (xoay trục) linh hoạt theo thị trường miễn là vẫn phục vụ sứ mệnh cốt lõi.</li>
+</ul>`,
+        lesson: `
+<h4 style="color: var(--accent-red); margin-bottom: 10px;">4. Bài học hành động</h4>
+<ul>
+    <li><strong>Định hình cốt lõi:</strong> Giữ vững lập trường về chất lượng sản phẩm và đạo đức kinh doanh, tuyệt đối không thỏa hiệp vì lợi nhuận chớp nhoáng.</li>
+    <li><strong>Tư duy thiết kế (Design Thinking):</strong> Liên tục thử nghiệm (A/B testing), đo lường và tối ưu hóa các phương pháp làm việc.</li>
+    <li><strong>Quản trị rủi ro linh hoạt:</strong> Xây dựng các kịch bản dự phòng (Scenario planning) để có thể phản ứng nhanh nhạy, xoay chuyển tình thế kịp thời.</li>
+</ul>`
     },
     {
         id: 4,
         title: 'Tập 04: LẤY THẾ THẮNG LỰC',
         videoId: '6Irz3fVfVws',
         image: 'assets/ho_chi_minh_style_1.png',
-        detail: 'Một tinh hoa trong nghệ thuật quân sự và ngoại giao của Việt Nam: khi lực lượng ta nhỏ bé hơn đối thủ, ta phải dùng "Thế" để giành chiến thắng. "Thế" bao gồm thời cơ chiến lược, địa lợi, nhân hòa và xu hướng của thời đại. Trong thương trường khốc liệt, các Startup hay doanh nghiệp vừa và nhỏ (SME) thường xuyên phải đối mặt với các ông lớn đa quốc gia có nguồn vốn khổng lồ (Lực). Bí quyết để không bị đè bẹp chính là kỹ năng mượn lực đẩy, tạo lập thế trận ngách và tối ưu hóa nguồn lực thông qua các liên minh chiến lược.',
-        analysis: 'Khái niệm "Thế" trong kinh doanh tương đương với Lợi thế cạnh tranh ngách (Niche advantage) và khả năng Nắm bắt xu hướng (Trend spotting).<br><br>Một công ty công nghệ có thể không có hàng tỷ đô la để quảng cáo, nhưng nếu họ đón đầu đúng làn sóng AI hay chuyển đổi xanh (Green Tech), họ sẽ có "Thế" mạnh mẽ để thu hút quỹ đầu tư và sự ủng hộ của công chúng. Lấy thế thắng lực còn là việc sử dụng đòn bẩy công nghệ (Automation) và đòn bẩy truyền thông mạng xã hội (Viral Marketing) để tạo ra tác động eksponential (tăng trưởng theo cấp số nhân) mà không tốn quá nhiều chi phí.',
-        lesson: '<ul style="margin-left: 20px; display: flex; flex-direction: column; gap: 10px;"><li><strong>Tránh đối đầu trực diện:</strong> Không tham gia vào cuộc chiến về giá với những gã khổng lồ. Hãy đánh vào thị trường ngách mà họ bỏ qua hoặc làm chưa tốt.</li><li><strong>Định vị Điểm bán hàng Độc nhất (USP):</strong> Xây dựng một giá trị khác biệt hoàn toàn để khách hàng phải tự tìm đến bạn.</li><li><strong>Đón đầu xu hướng:</strong> Luôn nghiên cứu các công nghệ mới và xu hướng tiêu dùng để tạo ra sản phẩm đi trước thời đại, nắm quyền chủ động thị trường.</li></ul>'
+        detail: `
+<h4 style="color: var(--accent-gold); margin-bottom: 10px;">1. Tinh hoa Nghệ thuật Quân sự</h4>
+<ul style="margin-bottom: 15px;">
+    <li><strong>Tư duy "Thế và Lực":</strong> Khi lực lượng ta nhỏ bé hơn đối thủ (yếu hơn về Lực), ta phải dùng "Thế" để giành chiến thắng. "Thế" bao gồm thời cơ chiến lược, địa lợi và lòng dân.</li>
+</ul>
+<h4 style="color: var(--accent-gold); margin-bottom: 10px;">2. Đối mặt với "Gã khổng lồ"</h4>
+<ul>
+    <li><strong>Chiến lược của SME và Startup:</strong> Trong thương trường khốc liệt, doanh nghiệp nhỏ phải đối mặt với các tập đoàn đa quốc gia có nguồn vốn khổng lồ. Bí quyết để không bị đè bẹp là mượn lực đẩy, tạo thế trận ngách và tối ưu nguồn lực.</li>
+</ul>`,
+        analysis: `
+<h4 style="color: var(--accent-gold); margin-bottom: 10px;">3. "Thế" trong Kinh doanh Hiện đại</h4>
+<ul>
+    <li><strong>Lợi thế Cạnh tranh Ngách (Niche Advantage):</strong> Tập trung vào một nhóm khách hàng nhỏ nhưng trung thành, nơi các công ty lớn không thèm hoặc không thể phục vụ linh hoạt được.</li>
+    <li><strong>Khả năng nắm bắt Xu hướng (Trend spotting):</strong> Không có tiền để giáo dục thị trường, nhưng nếu đón đầu đúng làn sóng công nghệ (như AI, năng lượng xanh), doanh nghiệp sẽ tạo ra lực hút mạnh mẽ đối với các quỹ đầu tư.</li>
+    <li><strong>Đòn bẩy (Leverage):</strong> Sử dụng Automation (tự động hóa) và Viral Marketing (hiệu ứng lan truyền) để tạo ra tác động theo cấp số nhân với chi phí cận biên cực thấp.</li>
+</ul>`,
+        lesson: `
+<h4 style="color: var(--accent-red); margin-bottom: 10px;">4. Bài học hành động</h4>
+<ul>
+    <li><strong>Tránh đối đầu trực diện:</strong> Tuyệt đối không tham gia vào cuộc chiến đốt tiền về giá với đối thủ lớn.</li>
+    <li><strong>Định vị USP độc đáo:</strong> Tạo ra "Điểm bán hàng độc nhất" khiến khách hàng chủ động tìm đến thay vì phải lôi kéo.</li>
+    <li><strong>Liên minh chiến lược:</strong> Đứng trên vai người khổng lồ bằng cách hợp tác với các nền tảng hoặc đối tác có chung tệp khách hàng.</li>
+</ul>`
     },
     {
         id: 5,
         title: 'Tập 05: SÁNH VAI VỚI CÁC CƯỜNG QUỐC NĂM CHÂU',
         videoId: 'a1m0kXl2VXs',
         image: 'assets/ho_chi_minh_style_3.png',
-        detail: 'Bức thư Bác gửi học sinh nhân ngày khai trường đầu tiên chứa đựng khát vọng cháy bỏng: đưa Việt Nam bước ra thế giới, tự tin sánh vai cùng các cường quốc. Đối với giới doanh nhân và tri thức hiện đại, đây chính là lời hiệu triệu mang tính bước ngoặt. Không còn tư duy bó hẹp trong "ao làng", doanh nghiệp Việt Nam cần mang trong mình DNA của sự vươn tầm toàn cầu (Global Mindset). Từ xuất khẩu nông sản đến xuất khẩu trí tuệ, phần mềm, công nghệ cao – mỗi bước đi đều khẳng định vị thế và lòng tự hào dân tộc trên bản đồ kinh tế quốc tế.',
-        analysis: 'Tư duy "Go Global" không chỉ là một lựa chọn mở rộng, mà đang dần trở thành yếu tố sống còn (Survival strategy) để thoát khỏi bẫy thu nhập trung bình.<br><br>Các case study điển hình như FPT xuất khẩu phần mềm, Viettel viễn thông toàn cầu hay VinFast chứng minh rằng: Người Việt Nam hoàn toàn có khả năng chiếm lĩnh thị trường quốc tế nếu đáp ứng được các tiêu chuẩn khắt khe. Phân tích chuỗi giá trị toàn cầu (Global Value Chain) cho thấy, chúng ta cần dịch chuyển từ vị trí gia công giá trị thấp lên khâu R&D (Nghiên cứu) và Branding (Làm thương hiệu) để tối đa hóa biên lợi nhuận.',
-        lesson: '<ul style="margin-left: 20px; display: flex; flex-direction: column; gap: 10px;"><li><strong>Nâng cấp tiêu chuẩn bản thân:</strong> Trau dồi ngoại ngữ, kỹ năng liên văn hóa và tư duy tư duy phản biện để làm việc trong môi trường đa quốc gia.</li><li><strong>Tiêu chuẩn hóa Quốc tế:</strong> Áp dụng các hệ thống quản lý chất lượng quốc tế (ISO, ESG) ngay từ ngày đầu thành lập doanh nghiệp.</li><li><strong>Tư duy toàn cầu, Hành động địa phương (Glocal):</strong> Xây dựng sản phẩm đạt chuẩn quốc tế nhưng vẫn thấu hiểu sâu sắc văn hóa và đặc tính của từng thị trường bản địa.</li></ul>'
+        detail: `
+<h4 style="color: var(--accent-gold); margin-bottom: 10px;">1. Khát vọng Vươn Tầm</h4>
+<ul style="margin-bottom: 15px;">
+    <li><strong>Lời hiệu triệu lịch sử:</strong> Bức thư Bác gửi học sinh chứa đựng khát vọng cháy bỏng đưa Việt Nam tự tin bước ra thế giới, sánh vai với các cường quốc.</li>
+    <li><strong>Từ "Ao làng" ra Biển lớn:</strong> Doanh nghiệp Việt Nam ngày nay cần phải từ bỏ tư duy an phận, trang bị cho mình DNA của sự vươn tầm toàn cầu (Global Mindset).</li>
+</ul>
+<h4 style="color: var(--accent-gold); margin-bottom: 10px;">2. Sự khẳng định Vị thế</h4>
+<ul>
+    <li><strong>Xuất khẩu trí tuệ:</strong> Bước qua giai đoạn xuất khẩu thô, chúng ta đang bước vào kỷ nguyên xuất khẩu công nghệ cao, phần mềm và chất xám, khẳng định lòng tự hào dân tộc.</li>
+</ul>`,
+        analysis: `
+<h4 style="color: var(--accent-gold); margin-bottom: 10px;">3. Tư duy "Go Global"</h4>
+<ul>
+    <li><strong>Chiến lược sống còn:</strong> Việc mở rộng ra thị trường quốc tế không chỉ là tham vọng, mà là lối thoát duy nhất để vượt qua bẫy thu nhập trung bình.</li>
+    <li><strong>Dịch chuyển Chuỗi Giá Trị:</strong> Phân tích chuỗi giá trị toàn cầu (Global Value Chain) cho thấy các doanh nghiệp như Viettel, FPT đã thành công nhờ việc chuyển dần từ khâu gia công lên các khâu R&D và làm chủ thương hiệu.</li>
+</ul>`,
+        lesson: `
+<h4 style="color: var(--accent-red); margin-bottom: 10px;">4. Bài học hành động</h4>
+<ul>
+    <li><strong>Nâng cấp tiêu chuẩn bản thân:</strong> Chuẩn hóa ngoại ngữ, rèn luyện kỹ năng làm việc liên văn hóa và tư duy tư duy phản biện.</li>
+    <li><strong>Tiêu chuẩn hóa Quốc tế:</strong> Áp dụng nghiêm ngặt các hệ thống quản lý chất lượng (ISO), cam kết về ESG ngay trong quy trình vận hành.</li>
+    <li><strong>Glocal (Global + Local):</strong> Sản phẩm phải đạt chất lượng quốc tế, nhưng cách thức tiếp thị phải thấu hiểu sâu sắc văn hóa địa phương.</li>
+</ul>`
     },
     {
         id: 6,
         title: 'Tập 06: GIAO LƯU VÀ HỎI ĐÁP',
         videoId: '92aCrbTLTSk',
         image: 'assets/ho_chi_minh_style_2.png',
-        detail: 'Tập podcast chuyển sang hình thức giao lưu trực tiếp, nơi các thính giả và doanh nhân đưa ra những câu hỏi thực tiễn, hóc búa về việc ứng dụng tư tưởng Cụ Hồ vào thực tế quản trị hàng ngày. Sự tương tác này không chỉ làm rõ hơn các triết lý đã nêu ở các tập trước mà còn thể hiện tinh thần cởi mở, tư duy phản biện và khả năng đối thoại hai chiều. Đây là minh chứng cho việc học tập qua trải nghiệm (Experiential Learning) và giải quyết vấn đề từ thực tiễn (Problem-solving).',
-        analysis: 'Trong khoa học quản lý hiện đại, giao lưu hỏi đáp đại diện cho việc xây dựng một "Tổ chức học tập" (Learning Organization) và "Văn hóa mở" (Open Culture).<br><br>Một doanh nghiệp thiếu vắng sự đối thoại, nơi cấp dưới chỉ biết tuân lệnh mù quáng, sẽ sớm rơi vào tình trạng đình trệ và sáng tạo bị bóp nghẹt. Khả năng lãnh đạo không nằm ở việc đưa ra mọi câu trả lời đúng, mà nằm ở việc biết cách đặt những câu hỏi xuất sắc (Coaching mindset) để kích thích tư duy của đội ngũ. Không gian an toàn tâm lý (Psychological Safety) là điều kiện kiên quyết để nhân sự dám lên tiếng.',
-        lesson: '<ul style="margin-left: 20px; display: flex; flex-direction: column; gap: 10px;"><li><strong>Văn hóa Cầu thị:</strong> Luôn sẵn sàng đối mặt với những câu hỏi khó từ nhân viên và đối tác. Chấp nhận sai lầm để cùng nhau cải thiện.</li><li><strong>Phát triển kỹ năng Coaching:</strong> Người quản lý cần rèn luyện kỹ năng khai vấn, giúp nhân viên tự tìm ra giải pháp thay vì cầm tay chỉ việc.</li><li><strong>Xây dựng cơ chế phản hồi (Feedback Loop):</strong> Tạo ra các kênh giao tiếp minh bạch để ý tưởng và thắc mắc từ cấp thấp nhất có thể truyền đạt trực tiếp đến Ban Lãnh đạo.</li></ul>'
+        detail: `
+<h4 style="color: var(--accent-gold); margin-bottom: 10px;">1. Đối thoại trực tiếp</h4>
+<ul style="margin-bottom: 15px;">
+    <li><strong>Thực tiễn hóa triết lý:</strong> Tập podcast là một không gian mở, nơi giải đáp những câu hỏi hóc búa, thiết thực nhất từ cộng đồng khởi nghiệp khi ứng dụng tư tưởng Cụ Hồ vào thương trường hiện đại.</li>
+    <li><strong>Tính hai chiều:</strong> Phản ánh tinh thần cởi mở, sự dân chủ trong việc tiếp nhận các luồng tư tưởng và khả năng phản biện mạnh mẽ.</li>
+</ul>
+<h4 style="color: var(--accent-gold); margin-bottom: 10px;">2. Học tập qua trải nghiệm</h4>
+<ul>
+    <li><strong>Giải quyết vấn đề (Problem-Solving):</strong> Không có một công thức chung tuyệt đối. Mọi bài học đều phải được "tiêu hóa" và điều chỉnh qua lăng kính thực tiễn của từng tổ chức.</li>
+</ul>`,
+        analysis: `
+<h4 style="color: var(--accent-gold); margin-bottom: 10px;">3. Xây dựng Tổ chức Học tập (Learning Organization)</h4>
+<ul>
+    <li><strong>Văn hóa Mở (Open Culture):</strong> Một tổ chức nơi cấp dưới chỉ biết tuân lệnh sẽ sớm rơi vào trì trệ. Khả năng đối thoại là mạch máu của sự sáng tạo.</li>
+    <li><strong>Coaching Mindset:</strong> Nhà quản lý xuất sắc không đưa ra câu trả lời cho mọi thứ, mà biết cách đặt câu hỏi khơi gợi để nhân viên tự tìm ra đáp án.</li>
+    <li><strong>An toàn Tâm lý (Psychological Safety):</strong> Nhân viên chỉ dám đặt câu hỏi và phản biện khi họ cảm thấy được an toàn và không bị trừng phạt nếu sai sót.</li>
+</ul>`,
+        lesson: `
+<h4 style="color: var(--accent-red); margin-bottom: 10px;">4. Bài học hành động</h4>
+<ul>
+    <li><strong>Văn hóa Cầu thị:</strong> Sẵn sàng đối mặt với chỉ trích. Chấp nhận và thừa nhận sai lầm một cách công khai để tạo sự tin tưởng.</li>
+    <li><strong>Phát triển Kỹ năng Khai vấn:</strong> Lãnh đạo cần học cách hỏi "Tại sao" và "Như thế nào" thay vì ra lệnh "Hãy làm đi".</li>
+    <li><strong>Cơ chế Phản hồi:</strong> Thiết lập các kênh ẩn danh hoặc trực tiếp để ý tưởng từ cấp thấp nhất có thể tới tai Ban lãnh đạo nhanh nhất.</li>
+</ul>`
     },
     {
         id: 7,
         title: 'Tập OFFLINE: NGHỊ QUYẾT 68 & KỶ NGUYÊN VƯƠN MÌNH',
         videoId: 'bZbwaC25eVg',
         image: 'assets/ho_chi_minh_style_3.png',
-        detail: 'Buổi chia sẻ offline mang tính chiến lược cao, kết hợp tư tưởng thời đại thông qua Nghị quyết 68 với những bài học lịch sử cốt lõi. Tập này mở ra bức tranh toàn cảnh về "kỷ nguyên vươn mình của dân tộc" trong bối cảnh nền kinh tế số, AI và cách mạng công nghiệp lần thứ tư đang diễn ra vũ bão. Sự chuyển mình vĩ mô này đặt ra áp lực tái cấu trúc cho toàn bộ cộng đồng doanh nghiệp, đòi hỏi một tư duy đổi mới triệt để để tận dụng tối đa các hành lang pháp lý và cơ hội giao thương mới.',
-        analysis: 'Phân tích Môi trường Vĩ mô (PESTEL Analysis) là năng lực bắt buộc đối với các CEO và C-level.<br><br>Sự ra đời của các Nghị quyết và chính sách mới từ Nhà nước là tín hiệu dẫn đường cho dòng vốn và xu hướng phát triển thị trường (như năng lượng tái tạo, kinh tế tuần hoàn, công nghệ bán dẫn). Doanh nghiệp biết "đứng trên vai người khổng lồ" – tức là hòa mình vào dòng chảy chiến lược quốc gia – sẽ nhận được sự ủng hộ mạnh mẽ về pháp lý và nguồn lực. Ngược lại, sự chậm trễ trong nhận thức vĩ mô có thể khiến mô hình kinh doanh nhanh chóng bị đào thải.',
-        lesson: '<ul style="margin-left: 20px; display: flex; flex-direction: column; gap: 10px;"><li><strong>Theo sát diễn biến Vĩ mô:</strong> Cập nhật liên tục các chính sách, nghị quyết và hiệp định thương mại tự do (FTA) để điều chỉnh chiến lược kinh doanh cho phù hợp.</li><li><strong>Tiên phong Chuyển đổi số:</strong> Áp dụng mạnh mẽ công nghệ tự động hóa, trí tuệ nhân tạo (AI) vào quy trình quản lý, sản xuất để gia tăng năng suất lao động.</li><li><strong>Tâm thế Đổi mới sáng tạo (Innovation mindset):</strong> Phá vỡ tư duy lối mòn, sẵn sàng đập bỏ những cấu trúc cũ kỹ để tái sinh trong một hình hài vững mạnh hơn.</li></ul>'
+        detail: `
+<h4 style="color: var(--accent-gold); margin-bottom: 10px;">1. Bức tranh Vĩ mô</h4>
+<ul style="margin-bottom: 15px;">
+    <li><strong>Kỷ nguyên vươn mình:</strong> Sự kiện offline đặc biệt kết nối trực tiếp tư tưởng lịch sử với Nghị quyết 68, định hình bức tranh toàn cảnh về sự chuyển mình vĩ đại của dân tộc trong kỷ nguyên mới.</li>
+    <li><strong>Áp lực tái cấu trúc:</strong> Sự bùng nổ của Kinh tế số, Trí tuệ Nhân tạo (AI) và Cách mạng 4.0 đang ép buộc các doanh nghiệp phải thay đổi toàn diện hoặc bị bỏ lại phía sau.</li>
+</ul>`,
+        analysis: `
+<h4 style="color: var(--accent-gold); margin-bottom: 10px;">2. Phân tích PESTEL và Tầm nhìn Lãnh đạo</h4>
+<ul>
+    <li><strong>Yếu tố Chính trị - Pháp lý:</strong> Nhận thức sâu sắc về các Nghị quyết của Đảng và Nhà nước là chìa khóa để "đứng trên vai người khổng lồ". Nó giúp doanh nghiệp tận dụng tối đa các ưu đãi pháp lý và nguồn lực quốc gia.</li>
+    <li><strong>Sự nhạy bén thị trường:</strong> Những người đi đầu trong chuyển đổi xanh, năng lượng tái tạo và kinh tế tuần hoàn sẽ chiếm lĩnh "đại dương xanh" nhờ sự hậu thuẫn từ xu hướng vĩ mô toàn cầu.</li>
+</ul>`,
+        lesson: `
+<h4 style="color: var(--accent-red); margin-bottom: 10px;">3. Bài học hành động</h4>
+<ul>
+    <li><strong>Theo sát Vĩ mô:</strong> Thường xuyên cập nhật, phân tích các chính sách nhà nước và các FTA để điều hướng con thuyền doanh nghiệp.</li>
+    <li><strong>Chuyển đổi số toàn diện:</strong> Đầu tư quyết liệt vào AI và Tự động hóa không chỉ để giảm chi phí mà còn tạo ra rào cản công nghệ vững chắc.</li>
+    <li><strong>Tâm thế Đổi mới (Innovation):</strong> Sẵn sàng "đập đi xây lại" các quy trình lỗi thời để thích ứng linh hoạt với dòng chảy thời đại.</li>
+</ul>`
     },
     {
         id: 8,
         title: 'Tập ĐẶC BIỆT: Việt Nam chẳng có gì, chỉ có hành trang duy nhất là lịch sử',
         videoId: 'pgqga6kE38s',
         image: 'assets/ho_chi_minh_style_1.png',
-        detail: 'Tập đúc kết series để lại một thông điệp vô cùng mạnh mẽ và đầy tự hào: Sức mạnh lớn nhất của Việt Nam khi bước ra sân chơi toàn cầu không phải là công nghệ vượt trội hay nguồn vốn khổng lồ, mà chính là chiều dài lịch sử hào hùng, tinh thần bất khuất không chịu khuất phục trước nghịch cảnh, và bề dày văn hóa đậm đà bản sắc. Đó là thứ tài sản vô giá, là hành trang độc nhất vô nhị mà không một đối thủ quốc tế nào có thể sao chép được. Khi chúng ta biến niềm tự hào lịch sử thành động lực làm việc, thành văn hóa doanh nghiệp, chúng ta sẽ tạo ra một sức mạnh cạnh tranh tuyệt đối.',
-        analysis: 'Trong lý thuyết Marketing và Xây dựng Thương hiệu (Brand Management), đây chính là cốt lõi của Tiếp thị Văn hóa (Cultural Marketing) và Nghệ thuật kể chuyện (Brand Storytelling).<br><br>Người tiêu dùng quốc tế ngày nay không chỉ mua một sản phẩm vật lý; họ mua câu chuyện, giá trị và văn hóa ẩn chứa bên trong sản phẩm đó. Sự kiên cường của người Việt Nam qua các cuộc chiến tranh, tinh thần đoàn kết và ý chí khởi nghiệp mạnh mẽ có thể được nhào nặn thành những câu chuyện thương hiệu truyền cảm hứng mãnh liệt. Văn hóa doanh nghiệp (Corporate Culture) nếu được xây dựng trên nền tảng lịch sử dân tộc sẽ tạo ra sự gắn kết vô địch nội bộ và sự khác biệt hóa (Differentiation) sâu sắc với bên ngoài.',
-        lesson: '<ul style="margin-left: 20px; display: flex; flex-direction: column; gap: 10px;"><li><strong>Tôn vinh Bản sắc Văn hóa:</strong> Đừng cố gắng trở thành một bản sao mờ nhạt của các phương Tây. Hãy tự hào và lồng ghép yếu tố văn hóa Việt Nam vào thiết kế, thông điệp và bao bì sản phẩm.</li><li><strong>Xây dựng Storytelling xuất sắc:</strong> Luyện tập kỹ năng kể chuyện doanh nghiệp. Chia sẻ hành trình vượt khó, những vấp ngã và ý chí kiên cường của đội ngũ để tạo sự đồng cảm với khách hàng.</li><li><strong>Phát huy Tinh thần Dân tộc trong công việc:</strong> Biến lòng yêu nước thành những hành động thiết thực: làm việc chăm chỉ hơn, sáng tạo hơn, và tạo ra các sản phẩm chất lượng để rạng danh thương hiệu Việt trên toàn cầu.</li></ul>'
+        detail: `
+<h4 style="color: var(--accent-gold); margin-bottom: 10px;">1. Tài sản Vô giá của Dân tộc</h4>
+<ul style="margin-bottom: 15px;">
+    <li><strong>Hành trang ra thế giới:</strong> Tập đúc kết toàn bộ series mang đến một thông điệp tự hào: Sức mạnh lõi của Việt Nam không phải là nguồn vốn hay công nghệ siêu việt, mà chính là bề dày lịch sử oai hùng và sự kiên cường bất khuất.</li>
+    <li><strong>Vũ khí Độc quyền:</strong> Tinh thần và văn hóa lịch sử là thứ tài sản "độc nhất vô nhị" mà không một tập đoàn quốc tế nào có thể vay mượn hay sao chép được.</li>
+</ul>`,
+        analysis: `
+<h4 style="color: var(--accent-gold); margin-bottom: 10px;">2. Tiếp thị Văn hóa (Cultural Marketing)</h4>
+<ul>
+    <li><strong>Brand Storytelling:</strong> Người tiêu dùng toàn cầu không chỉ mua "Tính năng vật lý" mà họ khao khát được kết nối với "Câu chuyện thương hiệu".</li>
+    <li><strong>Sức mạnh của Văn hóa:</strong> Lồng ghép sự kiên cường, vượt khó và bản sắc văn hóa Việt vào cốt lõi sản phẩm sẽ tạo ra sự khác biệt hóa (Differentiation) tuyệt đối trên thị trường quốc tế, tạo ra một liên kết cảm xúc sâu sắc.</li>
+</ul>`,
+        lesson: `
+<h4 style="color: var(--accent-red); margin-bottom: 10px;">3. Bài học hành động</h4>
+<ul>
+    <li><strong>Tôn vinh Bản sắc:</strong> Khai thác các chất liệu văn hóa, lịch sử bản địa đưa vào thiết kế bao bì, thông điệp truyền thông thay vì chỉ cố gắng bắt chước phương Tây.</li>
+    <li><strong>Nghệ thuật Kể chuyện:</strong> Đừng ngại chia sẻ những khó khăn, vấp ngã và hành trình nỗ lực vươn lên của doanh nghiệp. Sự chân thật tạo ra sự tin tưởng.</li>
+    <li><strong>Lòng Tự Tôn Dân Tộc:</strong> Chuyển hóa tinh thần yêu nước thành năng lượng làm việc tích cực: xây dựng những sản phẩm chất lượng cao nhất để rạng danh thương hiệu Việt trên toàn cầu.</li>
+</ul>`
     }
 ];
 
